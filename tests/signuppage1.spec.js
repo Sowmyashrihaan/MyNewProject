@@ -5,7 +5,7 @@ import {SignUpPage}from '../pages/SignUpPage1'
 test('verify user can sign up succesfully', async ({page})=>{
 
     const signuppage = new SignUpPage(page)
-    const username = 'Me1234513@'
+    const username = 'Me1234514@'
     const password = 'Me12345'
     await page.goto('https://www.demoblaze.com/')
         //click Sign Up
