@@ -11,7 +11,7 @@ test('verify user can sign up succesfully', async ({page})=>{
         //click Sign Up
         await signuppage.openSignUpPopUp()
 //enter details 
-await signuppage.enterSignupdetails(username,password)
+await signuppage.enterSignupdetails(username+Date.now().toString(), password)
 
 //wait for signup alert
   const dialogPromise = page.waitForEvent('dialog');
